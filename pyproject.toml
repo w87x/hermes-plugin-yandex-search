@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-plugin-yandex-search"
+version = "1.0.0"
+description = "Yandex Search API web-search provider plugin for Hermes Agent"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "w87x" }]
+dependencies = [
+    "httpx>=0.27,<1",
+]
+
+[project.urls]
+Homepage = "https://github.com/w87x/hermes-plugin-yandex-search"
+Issues = "https://github.com/w87x/hermes-plugin-yandex-search/issues"
+
+[project.entry-points."hermes_agent.plugins"]
+yandex-search = "hermes_plugin_yandex_search"
+
+[tool.setuptools.packages.find]
+include = ["hermes_plugin_yandex_search*"]
